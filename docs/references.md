@@ -65,6 +65,7 @@ running LLMs on Apple silicon.
 | **CraftRigs** | [https://www.craftrigs.com](https://www.craftrigs.com) | Community LLM benchmark database with Apple silicon results. Filter by model, quantization, and hardware. |
 | **WillItRunAI** | [https://willitrunai.com](https://willitrunai.com) | Check if a model fits on your hardware. Enter model size and RAM to see feasibility. |
 | **LLMCheck** | [https://llmcheck.net](https://llmcheck.net) | LLM performance database with Apple silicon-specific benchmarks. |
+| **Agent Infra Guide: Ollama 4K vs. 8K** | [Measured context comparison](https://agentinfraguide.com/local-ai/ollama-hosting#ollama-4k-vs-8k) | Matched Qwen2.5 7B Q4_K_M runs on a 24 GiB M4 Pro Mac mini: peak sampled process memory was 5.25 GB at 4K and 5.55 GB at 8K on a short retrieval task. Not total system memory or a long-context workload test. |
 | **EastonDev** | [https://eastondev.com](https://eastondev.com) | Apple silicon LLM benchmarks and guides. Regular updates with new model releases. |
 | **Vijay.eu** | [https://vijay.eu](https://vijay.eu) | Apple silicon ML benchmarks — token speeds, memory usage, and hardware comparisons. |
 | **r/LocalLLaMA** | [https://reddit.com/r/LocalLLaMA](https://reddit.com/r/LocalLLaMA) | The primary Reddit community for local LLM discussion. Extensive Apple silicon benchmark threads. |
